@@ -1,4 +1,4 @@
-package com.Ecommerce.Trends;
+package com.Ecommerce.trends;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
